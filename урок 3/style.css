@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box{
+    background-color: #b700ff;
+    text-align: center;
+    font-size: 35px;
+    font-weight: 400;
+    font-style: italic;
+    /*границы*/
+    border: 3px solid #ff0000;
+    /*внутренний отступ*/
+    padding-top: 60px;
+    padding-bottom: 60px;
+    padding-left: 20px; 
+    padding-right: 20px;
+    padding: 60px 20px 60px 20px;
+    /* вверх справо ниже слева */
+}
+
+.box:hover{
+    background-color: aqua;
+    cursor: pointer;
+}
+/*при наведении*/
+.conteiner{
+    background-color: #003cff;
+    font-size: 50px;
+    font-weight: 200;
+    font-style: italic;
+    /*границы*/
+    border: 3px solid #0400ff;
+      text-align: center;
+    padding: 100px 40px 100px 40px;
+}
+.btn{
+    width: 150px;
+    height: 100px;
+    background-color: red;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.btn.hover{
+    background-color: blueviolet;
+    transform: scale(1.05); /*кнопка чуть увеличивается*/
+}

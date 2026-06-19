@@ -1,0 +1,185 @@
+.header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding:  20px 50px;
+    gap: 0;
+}
+.nav{
+    display: flex;
+    gap: 50px;
+    cursor: pointer;
+    color: rgb(250, 215, 250);
+}
+.nav a{
+    margin-left: 50px;
+    cursor: pointer;
+    color: #696871;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    align-items: center;
+}
+
+.nav a:hover{
+    color: #5454D4;
+    text-decoration: underline;
+}
+
+.rg{
+   width: 211;
+   height: 60px;
+   background-color: #5454D4;
+   border-radius: 10px;
+   border: none;
+   font-weight: 700;
+   font-size: 15px;
+   color: white;
+   padding: 12px 35px;
+   margin-left: 40px;
+}
+
+.block{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    padding: 20px 50px 0 165px;
+}
+.ahha{
+    font-size: 72px;
+    font-weight: 700;
+    color: #19191b;
+}
+.haah{
+    font-size: 20px;
+    color: #696871;
+    margin-bottom: 35px;
+}
+.btn{
+   width: 211;
+   height: 60px;
+   background-color: #5454D4;
+   border-radius: 10px;
+   border: none;
+   font-weight: 700;
+   font-size: 15px;
+   color: white;
+   padding: 12px 35px;
+   margin-left: 0px;
+}
+
+.bg{
+    background-image: url(./images/image\ 1\ \(1\).png);
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    height: 537px;
+}
+
+.bs_text{
+    width: 426px;
+    height: 229px;
+    padding: 70px 0 234px 184px;
+    font-size: 20px;
+    color: #696871;
+}
+.bs_text h2{
+    color: #19191b;
+    font-size: 42px;
+}
+.batya{
+    display: flex;
+    align-items: center;
+    padding: 20px 50px 0 165px;
+}
+.son{
+    width: 385px;
+    height: 473px;
+}
+.mama h1{
+    font-size: 20px;
+    color: #19191b;
+    font-size: 42px;
+    width: 400px;
+    height: 50px;
+    margin-left: 100px;
+}
+.mama p{
+      width: 426px;
+    height: 229px;
+    font-size: 20px;
+    color: #696871;
+    margin-left: 100px;
+}
+.mama a{
+    width: 89px;
+    height: 22px;
+    margin-left: 100px;
+}
+.jason{
+    display: flex;
+    justify-content: space-between;   
+    padding: 5px 50px 165px 165px;
+}
+
+.ara{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 50px;
+    gap: 100px;
+}
+.form-wrapper p{
+    font-size: 28px;
+    font-weight: 600;
+    color: #19191b;
+    margin-bottom: 25px;
+}
+
+.yry{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+.yry input[type="email"],
+.yry input[type="password"]{
+    padding: 16px;
+    border: 1px solid #E5E5E5;
+    border-radius: 10px;
+    font-size: 16px;
+    background: #F9F9FB;
+}
+.yry button{
+    padding: 16px;
+    background-color: #5454D4;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.Features-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; 
+}
+
+.second{
+    display: flex;
+    margin-top: 40px;
+}
+
+.Benchmarks-featere{
+    width: 307px;
+    height: 237px;
+    text-align: center;
+}
+.card.card_one{
+    background-color: #5454D4;
+    padding: 40px 85px 0px 108px;
+}
